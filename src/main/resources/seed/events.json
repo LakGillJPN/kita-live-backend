@@ -1,0 +1,114 @@
+[
+    {
+      "title": "Spring Boot Workshop",
+      "description": "Learn Spring Boot fundamentals with hands-on coding.",
+      "venue": "Shirioshi Conference Hall",
+      "startTime": "2025-11-15T10:00:00",
+      "endTime": "2025-11-15T17:00:00",
+      "capacity": 50,
+      "category": "Technology",
+      "price": 2000.0,
+      "imageUrl": "https://example.com/images/springboot.png"
+    },
+    {
+      "title": "Java Meetup",
+      "description": "Networking and talks by Java professionals.",
+      "venue": "Osaka Tech Hub",
+      "startTime": "2025-12-05T18:30:00",
+      "endTime": "2025-12-05T21:00:00",
+      "capacity": 100,
+      "category": "Technology",
+      "price": 0.0,
+      "imageUrl": "https://example.com/images/javameetup.png"
+    },
+    {
+      "title": "Sapporo Snow Festival",
+      "description": "Winter lights and sculptures.",
+      "venue": "Odori Park, Sapporo",
+      "startTime": "2026-02-05T18:30:00",
+      "endTime": "2026-02-25T21:00:00",
+      "capacity": 1000,
+      "category": "Meetup",
+      "price": 0.0,
+      "imageUrl": "https://example.com/images/snowfestivalpic.png"
+    },
+    {
+      "title": "Hokkaido Tech Summit",
+      "description": "A gathering for developers and startups focusing on innovation in northern Japan.",
+      "venue": "Sapporo Convention Center",
+      "startTime": "2026-03-10T09:00:00",
+      "endTime": "2026-03-10T17:00:00",
+      "capacity": 300,
+      "category": "Technology",
+      "price": 3500.0,
+      "imageUrl": "https://example.com/images/techsummit.png"
+    },
+    {
+      "title": "Otaru Canal Light Festival",
+      "description": "Enjoy the romantic illumination of Otaru Canal with local food stalls and performances.",
+      "venue": "Otaru Canal",
+      "startTime": "2026-02-07T17:00:00",
+      "endTime": "2026-02-14T21:00:00",
+      "capacity": 500,
+      "category": "Art & Culture",
+      "price": 0.0,
+      "imageUrl": "https://example.com/images/otaru_festival.png"
+    },
+    {
+      "title": "Hakodate Seafood Market Tour",
+      "description": "Taste the best of Hokkaido’s seafood and learn from local fishers.",
+      "venue": "Hakodate Morning Market",
+      "startTime": "2026-04-12T08:00:00",
+      "endTime": "2026-04-12T12:00:00",
+      "capacity": 40,
+      "category": "Food & Drink",
+      "price": 2500.0,
+      "imageUrl": "https://example.com/images/hakodate_seafood.png"
+    },
+    {
+      "title": "Furano Lavender Photography Workshop",
+      "description": "Capture the beauty of Furano’s lavender fields with expert guidance.",
+      "venue": "Farm Tomita, Furano",
+      "startTime": "2026-07-15T09:00:00",
+      "endTime": "2026-07-15T15:00:00",
+      "capacity": 30,
+      "category": "Art & Culture",
+      "price": 4000.0,
+      "imageUrl": "https://example.com/images/furano_lavender.png"
+    },
+    {
+      "title": "Asahikawa Winter Coding Retreat",
+      "description": "A weekend retreat for developers to code, collaborate, and relax in Hokkaido’s winter.",
+      "venue": "Asahikawa Grand Hotel",
+      "startTime": "2026-01-20T10:00:00",
+      "endTime": "2026-01-22T16:00:00",
+      "capacity": 80,
+      "category": "Technology",
+      "price": 12000.0,
+      "imageUrl": "https://example.com/images/asahikawa_retreat.png"
+    },
+    {
+      "title": "Sapporo Ramen Expo",
+      "description": "Discover Hokkaido’s diverse ramen styles with top chefs and vendors.",
+      "venue": "Sapporo Dome",
+      "startTime": "2026-05-03T11:00:00",
+      "endTime": "2026-05-05T20:00:00",
+      "capacity": 1500,
+      "category": "Food & Drink",
+      "price": 1500.0,
+      "imageUrl": "https://example.com/images/ramenexpo.png"
+    },
+    {
+      "title": "Niseko Mountain Wellness Retreat",
+      "description": "A 3-day wellness and nature retreat featuring yoga, hot springs, and local cuisine.",
+      "venue": "Niseko Village",
+      "startTime": "2026-06-10T08:00:00",
+      "endTime": "2026-06-12T18:00:00",
+      "capacity": 60,
+      "category": "Other",
+      "price": 25000.0,
+      "imageUrl": "https://example.com/images/niseko_retreat.png"
+    }
+  ]
+  
+  
