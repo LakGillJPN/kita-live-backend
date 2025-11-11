@@ -32,4 +32,22 @@ build/
 ### VS Code ###
 .vscode/
 
+# Application configs (keep secrets out of git)
 application.yml
+application-local.yml
+application-dev.yml
+
+# AWS Elastic Beanstalk
+.elasticbeanstalk/
+*.war
+*.jar
+!target/*.jar
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# AWS credentials (never commit!)
+.aws/
+aws-credentials.txt

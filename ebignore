@@ -1,0 +1,19 @@
+# Files to ignore when deploying to Elastic Beanstalk
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.mvn/wrapper/maven-wrapper.jar
+target/
+.git/
+.gitignore
+README.md
+HELP.md
+*.md
+.env
+.env.local
+application.yml
+application-dev.yml
+src/test/
+
